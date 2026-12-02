@@ -2,6 +2,8 @@
 
 trialscout reads the trials you have already run on a machine and suggests which settings to try next.
 
+In technical terms: Bayesian optimisation and design of experiments for machine settings, from a CSV of past trials.
+
 ## The problem, explained simply
 
 Getting a new recipe right means changing several things: oven temperature, baking time, the amount of water. Most people change one thing at a time and go by feel, and it takes many attempts. Setting up a machine works the same way, except that every attempt costs material and machine time. There is a mathematical method that picks each next attempt so that as few as possible are needed (Bayesian optimisation), but until now using it has meant writing a program. trialscout brings it to a table anyone can keep: one row per trial, with the settings used and the result measured. It learns from the rows how the settings shape the result and proposes the next settings worth trying. You run that trial, add the row, and ask again.
